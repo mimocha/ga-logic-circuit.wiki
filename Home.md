@@ -12,4 +12,17 @@ The programming language used in this project is:
 * __MATLAB__ for data analysis
 * __Java__ for circuit simplification & miscellany
 
-Table of contents will go here.
+-----
+
+Table of Contents
+=================
+
+<!--ts-->
+   * [Home](https://github.com/mimocha/ga-logic-circuit/wiki)
+   * [Methodology](https://github.com/mimocha/ga-logic-circuit/wiki/Methodology)
+   	* [FPGA Modules](https://github.com/mimocha/ga-logic-circuit/wiki/FPGA-Modules)
+   	* [Genetics Algorithm Program](https://github.com/mimocha/ga-logic-circuit/wiki/Genetics-Algorithm-Program)
+   	* [MATLAB Data Analysis](https://github.com/mimocha/ga-logic-circuit/wiki/MATLAB-Data-Analysis)
+	* [Circuit Simplification Program](https://github.com/mimocha/ga-logic-circuit/wiki/Circuit-Simplification-Program)
+   * [Results](https://github.com/mimocha/ga-logic-circuit/wiki/Results)
+<!--te-->
