@@ -12,7 +12,7 @@
 
  1. Cross-compile for ARM Cortex A9 with `make arm`
 
-	*Or compile for PC debugging with `make pc`*
+	*Or compile for PC debugging with* `make pc`
 
  2. Copy binary file `ga.prog` to DE0-nano-SoC with `scp`
 
